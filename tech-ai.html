@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technologie & KI | Hey Contact Heroes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="https://i.ibb.co/SX6vTKJC/HCH-FINAL-Logo-WEB-2-1.png" alt="Logo"></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Startseite</a></li>
+                    <li><a href="leistungen.html">Leistungen</a></li>
+                    <li><a href="branchen.html">Branchenlösungen</a></li>
+                    <li><a href="uber-uns.html">Über uns</a></li>
+                    <li><a href="warum-hch.html">Warum HCH</a></li>
+                    <li><a href="referenzen.html">Referenzen</a></li>
+                    <li><a href="karriere.html">Karriere</a></li>
+                    <li><a href="tech-ai.html" class="active">Technologie & KI</a></li>
+                    <li><a href="insights.html">Insights</a></li>
+                </ul>
+            </nav>
+            <a href="kontakt.html" class="btn-contact">Kontakt <i data-lucide="arrow-right"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="sub-hero" style="padding: 160px 0 100px; background: var(--color-purple); color: white;">
+            <div class="container">
+                <h1 style="font-size: 64px; font-weight: 800;">High-End <span>Technologie.</span></h1>
+                <p style="font-size: 20px; max-width: 600px; opacity: 0.9;">Wir kombinieren menschliche Intelligenz mit modernster KI-Technologie für den perfekten Kundenservice.</p>
+            </div>
+        </section>
+
+        <section style="padding: 100px 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; margin-bottom: 120px;">
+                    <div>
+                        <h2>KI im <span>Kundenservice</span></h2>
+                        <p class="section-desc">Künstliche Intelligenz ist bei uns kein Schlagwort, sondern gelebter Alltag. Wir nutzen KI-Tools, um unsere Heroes zu unterstützen und Prozesse zu beschleunigen.</p>
+                        <ul style="display: flex; flex-direction: column; gap: 15px;">
+                            <li style="display: flex; gap: 10px;"><i data-lucide="cpu" style="color: var(--color-purple);"></i> Automatische Ticket-Vorsortierung</li>
+                            <li style="display: flex; gap: 10px;"><i data-lucide="cpu" style="color: var(--color-purple);"></i> Echtzeit-Sprachübersetzung</li>
+                            <li style="display: flex; gap: 10px;"><i data-lucide="cpu" style="color: var(--color-purple);"></i> Sentiment-Analyse für Qualitätsmanagement</li>
+                        </ul>
+                    </div>
+                    <div style="background: #f0f0f0; border-radius: 30px; height: 400px; display: flex; align-items: center; justify-content: center;">
+                         <i data-lucide="binary" size="100" style="color: var(--color-purple); opacity: 0.2;"></i>
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; flex-direction: row-reverse;">
+                    <div style="order: 2;">
+                        <h2>Sicherheit & <span>Infrastruktur</span></h2>
+                        <p class="section-desc">Remote-Arbeit erfordert höchste Sicherheitsstandards. Unsere gesamte Infrastruktur ist auf maximale Sicherheit und 100% DSGVO-Konformität ausgelegt.</p>
+                        <ul style="display: flex; flex-direction: column; gap: 15px;">
+                            <li style="display: flex; gap: 10px;"><i data-lucide="shield-check" style="color: var(--color-teal);"></i> Verschlüsselte VPN-Verbindungen</li>
+                            <li style="display: flex; gap: 10px;"><i data-lucide="shield-check" style="color: var(--color-teal);"></i> ISO-zertifizierte Rechenzentren</li>
+                            <li style="display: flex; gap: 10px;"><i data-lucide="shield-check" style="color: var(--color-teal);"></i> Regelmäßige Security-Audits</li>
+                        </ul>
+                    </div>
+                    <div style="order: 1; background: #f0f0f0; border-radius: 30px; height: 400px; display: flex; align-items: center; justify-content: center;">
+                         <i data-lucide="lock" size="100" style="color: var(--color-teal); opacity: 0.2;"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 60px 0 30px; background: #111; color: white; text-align: center; font-size: 12px; opacity: 0.4;">
+        <p>&copy; 2026 Hey Contact Heroes GmbH. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+    <script src="main.js"></script>
+</body>
+</html>
